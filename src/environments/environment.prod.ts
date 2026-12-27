@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: "https://ecommercespringbootfinal.onrender.com",
+  apiUrl: "https://ecommercespringbootfinal-8a3v.onrender.com",
 };
