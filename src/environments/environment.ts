@@ -4,7 +4,7 @@
 
 export const environment = {
   production: false,
-  apiUrl: "https://ecommercespringbootfinal.onrender.com",
+  apiUrl: "https://ecommercespringbootfinal-8a3v.onrender.com",
 };
 
 /*
